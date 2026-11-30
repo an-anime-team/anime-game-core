@@ -81,6 +81,3 @@ all = [
     "external",
     "patches"
 ]
-
-[build-dependencies]
-protobuf-codegen = { version = "3.7.2", optional = true }
